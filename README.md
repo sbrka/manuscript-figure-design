@@ -46,7 +46,7 @@ Full spec — every theme, geom, and export setting, plus copy-paste prompts —
 Clone this repo into your Claude skills directory:
 
 ```bash
-git clone https://github.com/<your-username>/manuscript-figure-design.git \
+git clone https://github.com/sbrka/manuscript-figure-design.git \
   ~/.claude/skills/manuscript-figure-design
 ```
 
@@ -58,7 +58,7 @@ types above, or you can invoke it explicitly with `/manuscript-figure-design`.
 You don't need Claude to use the templates — they are ordinary scripts:
 
 ```bash
-git clone https://github.com/<your-username>/manuscript-figure-design.git
+git clone https://github.com/sbrka/manuscript-figure-design.git
 cd manuscript-figure-design/templates
 Rscript forest_plot_template.R        # R
 python3 composite_bars_template.py    # Python
