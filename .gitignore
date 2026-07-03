@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+
+# Figure outputs produced by running the templates (dummy-data examples)
+*_example.pdf
+*_example.png
+*_example.svg
